@@ -1,63 +1,439 @@
-<!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Стайлгайд — YOU AT</title><link rel="icon" href="assets/mark.svg"><link rel="stylesheet" href="style.css"><script src="navigation.js" defer></script></head>
-<body><div class="wrap">
-<header class="hero"><div><h1>Стайлгайд</h1><p>Айдентика сервиса, который помогает найти первую дизайн-стажировку</p></div><div class="hero-art" aria-hidden="true"><img src="assets/badge.webp" alt=""></div></header>
-<div class="layout"><nav aria-label="Разделы стайлгайда"><a href="#about" aria-current="location">О you at</a>
-<a href="#logo">Логотип</a>
-<a href="#colors">Цвета</a>
-<a href="#type">Типографика</a>
-<a href="#components">Компоненты</a>
-<a href="#visual">Визуальный язык</a>
-<a href="#media">Носители</a></nav><main><section class="panel" id="about" aria-labelledby="about-title"><h2 id="about-title">О you at</h2>
-<p class="lead">Сервис для поиска дизайн-стажировок и подготовки к отбору на основе требований компании и опыта предыдущих кандидатов</p>
-<h3 class="air">Личность бренда</h3><p class="lead">Опытный коллега, который уже прошёл этот путь. Он знает, как устроен отбор в команду и помогает подойти к первой стажировке</p>
-<h3 class="air">Ценности бренда</h3><div class="pairs values"><article class="value"><h3>Прозрачность</h3><p>Показываем, чего ждать от отбора и что оценивает команда</p></article>
-<article class="value"><h3>Обмен опытом</h3><p>Истории прошедших отбор помогают понять, как устроена работа</p></article>
-<article class="value"><h3>Практичность</h3><p>Даём советы, которые можно применить к портфолио и подготовке</p></article>
-<article class="value"><h3>Осознанный рост</h3><p>Помогаем оценить свой уровень, выбрать цель и следующий шаг</p></article></div>
-</section>
-<section class="panel" id="logo" aria-labelledby="logo-title"><h2 id="logo-title">Логотип</h2>
-<p>Буквы a и t соединены в один знак. В шапке показываем название целиком, а в футере, где бренд уже знаком, оставляем знак.</p>
-<div class="pairs"><figure><div class="logo-box"><div class="logo-stage"><img src="assets/logo.svg" alt="Полный логотип you at"></div><h3>Полная версия</h3><p>276 × 119 px / Обложка и промо</p></div><figcaption>В шапке: 104 × 45 px. Отступ слева 10 px, сверху и снизу по 15 px</figcaption></figure>
-<figure><div class="logo-box"><div class="logo-stage"><img class="mark" src="assets/mark.svg" alt="Фирменный знак at"></div><h3>Знак</h3><p>120 × 119 px / Аватар канала</p></div><figcaption>В футере: 44 × 44 px. Выравниваем по левому краю контента</figcaption></figure></div>
-<h3>Охранное поле</h3><p>Для отдельного размещения берём за модуль x четверть высоты логотипа. Оставляем не меньше x с каждой стороны. В навигации действуют отступы компонента.</p>
-<div class="safe"><div><img src="assets/logo-light.svg" alt="Полная версия на светлом фоне"></div><div><h3>208 × 90 px</h3><p>x = 22,5 px. С полями: 253 × 135 px. На светлом фоне слово you графитовое, знак сохраняет свой цвет.</p></div></div>
-<p>Не растягиваем знак и не меняем расстояние между you и at. На пёстром фоне используем однотонную подложку.</p>
-</section>
-<section class="panel" id="colors" aria-labelledby="colors-title"><h2 id="colors-title">Цвета</h2>
-<p>Графитовый фон объединяет страницы. Серые поверхности группируют контент, а лайм показывает главное действие или текущий выбор.</p><div class="pairs swatches"><article class="swatch lime"><h3>Accent · Лайм</h3><p>#BEFA36</p><p>Основная кнопка, выбранная вкладка, сохранённая вакансия</p></article>
-<article class="swatch graphite"><h3>Primary · Графит</h3><p>#2E2E2E</p><p>Фон страниц, текст на лайме и на светлых поверхностях</p></article>
-<article class="swatch grey"><h3>Secondary · Серый</h3><p>#515151</p><p>Шапка, карточки стажировок и второстепенные кнопки</p></article>
-<article class="swatch white"><h3>Белый</h3><p>#FAFAFA</p><p>Заголовки, основной текст и иконки на тёмном фоне</p></article>
-<article class="swatch pale"><h3>Светло-серый</h3><p>#EEEEEA</p><p>Подложка для иллюстраций и примеров на светлом фоне</p></article>
-<article class="swatch gradient"><h3>Градиент</h3><p>#BCFA38 → #72C624</p><p>Крупные фигуры на обложках. Для кнопок используем ровный цвет</p></article></div><h3>Основное действие</h3><p>При наведении и нажатии лайм темнеет. Подпись остаётся графитовой во всех трёх состояниях.</p><div class="states"><div><i style="background:#BEFA36"></i>Обычное<small>#BEFA36</small></div>
-<div><i style="background:#B0E932"></i>Наведение<small>#B0E932</small></div>
-<div><i style="background:#9DD027"></i>Нажатие<small>#9DD027</small></div></div><div class="dark"><h3>Стажёр — продуктовый дизайнер</h3><p class="muted">Москва • Гибрид</p></div><p>Для вторичных подписей на тёмном фоне используем белый с прозрачностью 50%. Названия и важные условия оставляем белыми.</p>
-</section>
-<section class="panel" id="type" aria-labelledby="type-title"><h2 id="type-title">Типографика</h2>
-<dl class="types"><div><dt>H1 · Акцентный заголовок<span>Druk Wide Cyr Bold · 37 px</span></dt><dd>Главный акцентный заголовок</dd></div>
-<div><dt>H2 · Заголовок раздела<span>Inter SemiBold · 28 px</span></dt><dd>Заголовки разделов и промоблоков</dd></div>
-<div><dt>H3 · Заголовок карточки<span>Inter SemiBold · 21 px</span></dt><dd>Заголовки карточек и подразделов</dd></div>
-<div><dt>Основной текст<span>Inter SemiBold · 16 px</span></dt><dd>Основной текст, кнопки и фильтры</dd></div>
-<div><dt>Подпись<span>Inter SemiBold · 12 px</span></dt><dd>Подписи и дополнительная информация</dd></div></dl>
-</section>
-<section class="panel" id="components" aria-labelledby="components-title"><h2 id="components-title">Сетка и отступы</h2>
-<h3>Десктоп 1280 px</h3><p>Шапка и обложка занимают 1136 px. Основной контент профиля и каталога уже: 880 px. Оба контейнера выровнены по центру.</p><figure class="dark scheme"><figcaption>Шапка · 72 + 1136 + 72 px</figcaption><div aria-hidden="true" style="grid-template-columns:72fr 1136fr 72fr"><span class="neutral">72</span><span class="lime">1136</span><span class="neutral">72</span></div></figure><figure class="dark scheme"><figcaption>Контент · 200 + 880 + 200 px</figcaption><div aria-hidden="true" style="grid-template-columns:200fr 880fr 200fr"><span class="neutral">200</span><span class="lime">880</span><span class="neutral">200</span></div></figure><figure class="dark scheme"><figcaption>Каталог · фильтры 277, интервал 24, выдача 579 px</figcaption><div aria-hidden="true" style="grid-template-columns:277fr 24fr 579fr"><span class="neutral">277</span><span class="neutral"></span><span class="lime">579</span></div></figure><div class="pairs"><div class="dark"><h3>По вертикали</h3><p>56 px до шапки высотой 75 px. Через 52 px начинается контент профиля.</p></div><div class="dark"><h3>Внутри профиля</h3><p>48 px между разделами, 16 px от заголовка до контента, 8 px до пояснения.</p></div></div><h3>Карточка вакансии</h3><p>Поля со всех сторон — 20 px. Между компанией, названием и условиями — 12 px. Карточка растёт по высоте, если название занимает две строки.</p>
-</section>
-<section class="panel" id="visual" aria-labelledby="visual-title"><h2 id="visual-title">Визуальный язык</h2>
-<h3>Выделение</h3><p>Как в графическом редакторе, выделение показывает, с чем сейчас работают. На сайте мы акцентируем одну часть заголовка сплошной лаймовой подложкой.</p><div class="pattern"><picture class=""><source media="(max-width: 700px)" srcset="assets/pattern-mobile.webp"><img src="assets/pattern.webp" alt="" loading="lazy"></picture><strong>дизайн-стажировки</strong></div><p>Оставляем вокруг текста свободное место. Фоновые квадраты приглушаем к центру, чтобы они не мешали чтению. На странице 404 из самих ячеек складывается номер ошибки.</p><h3>3D-иллюстрации</h3><p>Один предмет обозначает одно действие. Показываем фактуру бумаги, металла и пластика. Лайм оставляем для детали, которая объясняет действие.</p><div class="objects"><figure><img src="assets/offer.webp" alt="" loading="lazy"><figcaption>Оффер</figcaption></figure>
-<figure><img src="assets/reply.webp" alt="" loading="lazy"><figcaption>Ответ</figcaption></figure>
-<figure><img src="assets/settings.webp" alt="" loading="lazy"><figcaption>Настройки</figcaption></figure></div>
-</section>
-<section class="panel" id="voice" aria-labelledby="voice-title"><h2 id="voice-title">Tone of Voice</h2>
-<p>Говорим на «ты», как коллега, который уже прошёл отбор. Предлагаем конкретный следующий шаг и не обещаем, что кандидата возьмут.</p><article class="dark"><h3>Поиск без результатов</h3><div class="pairs voice"><div><h4>Не так</h4><p>По вашему запросу ничего не найдено.</p></div><div><h4>Так</h4><p>С такими фильтрами стажировок нет. Убери город или выбери удалёнку.</p></div></div></article>
-<article class="dark"><h3>Дедлайн</h3><div class="pairs voice"><div><h4>Не так</h4><p>Скорее! Не упусти стажировку мечты!</p></div><div><h4>Так</h4><p>Заявки принимают до 18 мая. Перед отправкой проверь ссылку на портфолио.</p></div></div></article>
-<article class="dark"><h3>Первый кейс</h3><div class="pairs voice"><div><h4>Не так</h4><p>Без коммерческого опыта будет сложно.</p></div><div><h4>Так</h4><p>Начни с учебного проекта. Сравни два варианта и объясни свой выбор.</p></div></div></article>
-</section>
-<section class="panel" id="media" aria-labelledby="media-title"><h2 id="media-title">Носители</h2>
-<div class="gallery"><picture class=""><source media="(max-width: 700px)" srcset="assets/badges-mobile.webp"><img src="assets/badges.webp" alt="Бейджи YOU AT с лаймовыми лентами" loading="lazy"></picture>
-<picture class=""><source media="(max-width: 700px)" srcset="assets/stickers-mobile.webp"><img src="assets/stickers.webp" alt="Фирменные наклейки YOU AT на ноутбуке" loading="lazy"></picture>
-<picture class=""><source media="(max-width: 700px)" srcset="assets/worksheets-mobile.webp"><img src="assets/worksheets.webp" alt="Лист для заметок после собеседования" loading="lazy"></picture></div>
-</section></main></div>
-<footer><img src="assets/mark.svg" alt="YOU AT"><div><p>Если есть вопросы, идеи или вы хотите принять участие в раннем доступе — напишите нам <a href="mailto:YOUAT@mail.ru">YOUAT@mail.ru</a></p><p>© 2026 YOU AT</p></div></footer>
-</div></body></html>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Стайлгайд — YOU AT</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="navigation.js" defer></script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <div>
+          <h1>Стайлгайд</h1>
+          <p>
+            Айдентика сервиса, который помогает найти первую дизайн‑стажировку
+          </p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/badge.webp" alt="" />
+        </div>
+      </header>
+      <div class="layout">
+        <nav aria-label="Разделы стайлгайда">
+          <a href="#about" aria-current="location">О you at</a>
+          <a href="#logo">Логотип</a>
+          <a href="#colors">Цвета</a>
+          <a href="#type">Типографика</a>
+          <a href="#components">Компоненты</a>
+          <a href="#visual">Визуальный язык</a>
+          <a href="#media">Носители</a>
+        </nav>
+        <main>
+          <section class="panel" id="about" aria-labelledby="about-title">
+            <h2 id="about-title">О you at</h2>
+            <p class="lead">
+              Сервис для поиска дизайн-стажировок и подготовки к отбору на
+              основе требований компании и опыта предыдущих кандидатов
+            </p>
+            <h3 class="air">Личность бренда</h3>
+            <p class="lead">
+              Опытный коллега, который уже прошёл этот путь. Он знает, как
+              устроен отбор в команду и помогает подойти к первой стажировке
+            </p>
+            <h3 class="air">Ценности бренда</h3>
+            <div class="pairs values">
+              <article class="value">
+                <h3>Прозрачность</h3>
+                <p>Показываем, чего ждать от отбора и что оценивает команда</p>
+              </article>
+              <article class="value">
+                <h3>Обмен опытом</h3>
+                <p>
+                  Истории прошедших отбор помогают понять, как устроена работа
+                </p>
+              </article>
+              <article class="value">
+                <h3>Практичность</h3>
+                <p>
+                  Даём советы, которые можно применить к портфолио и подготовке
+                </p>
+              </article>
+              <article class="value">
+                <h3>Осознанный рост</h3>
+                <p>
+                  Помогаем оценить свой уровень, выбрать цель и следующий шаг
+                </p>
+              </article>
+            </div>
+          </section>
+          <section class="panel" id="logo" aria-labelledby="logo-title">
+            <h2 id="logo-title">Логотип</h2>
+            <p>
+              Буквы a и t соединены в один знак. В шапке показываем название
+              целиком, а в футере, где бренд уже знаком, оставляем знак
+            </p>
+            <div class="pairs">
+              <figure>
+                <div class="logo-box">
+                  <div class="logo-stage">
+                    <img src="assets/logo.svg" alt="Полный логотип you at" />
+                  </div>
+                  <h3>Полная версия</h3>
+                  <p>276 × 119 px / Обложка и промо</p>
+                </div>
+                <figcaption>
+                  В шапке: 104 × 45 px. Отступ слева 10 px, сверху и снизу по 15
+                  px
+                </figcaption>
+              </figure>
+              <figure>
+                <div class="logo-box">
+                  <div class="logo-stage">
+                    <img
+                      class="mark"
+                      src="assets/mark.svg"
+                      alt="Фирменный знак at"
+                    />
+                  </div>
+                  <h3>Знак</h3>
+                  <p>120 × 119 px / Аватар канала</p>
+                </div>
+                <figcaption>
+                  В футере: 44 × 44 px. Выравниваем по левому краю контента
+                </figcaption>
+              </figure>
+            </div>
+            <h3>Охранное поле</h3>
+            <p>
+              Для отдельного размещения берём за модуль x четверть высоты
+              логотипа. Оставляем не меньше x с каждой стороны. В навигации
+              действуют отступы компонента
+            </p>
+            <div class="safe">
+              <div>
+                <img
+                  src="assets/logo-light.svg"
+                  alt="Полная версия на светлом фоне"
+                />
+              </div>
+              <div>
+                <h3>208 × 90 px</h3>
+                <p>
+                  x = 22,5 px. С полями: 253 × 135 px. На светлом фоне слово you
+                  графитовое, знак сохраняет свой цвет
+                </p>
+              </div>
+            </div>
+            <p>
+              Не растягиваем знак и не меняем расстояние между you и at. На
+              пёстром фоне используем однотонную подложку
+            </p>
+          </section>
+          <section class="panel" id="colors" aria-labelledby="colors-title">
+            <h2 id="colors-title">Цвета</h2>
+            <p>
+              Графитовый фон объединяет страницы. Серые поверхности группируют
+              контент, а лайм показывает главное действие или текущий выбор
+            </p>
+            <div class="pairs swatches">
+              <article class="swatch lime">
+                <h3>Accent · Лайм</h3>
+                <p>#BEFA36</p>
+                <p>Основная кнопка, выбранная вкладка, сохранённая вакансия</p>
+              </article>
+              <article class="swatch graphite">
+                <h3>Primary · Графит</h3>
+                <p>#2E2E2E</p>
+                <p>Фон страниц, текст на лайме и на светлых поверхностях</p>
+              </article>
+              <article class="swatch grey">
+                <h3>Secondary · Серый</h3>
+                <p>#515151</p>
+                <p>Шапка, карточки стажировок и второстепенные кнопки</p>
+              </article>
+              <article class="swatch white">
+                <h3>Белый</h3>
+                <p>#FAFAFA</p>
+                <p>Заголовки, основной текст и иконки на тёмном фоне</p>
+              </article>
+              <article class="swatch pale">
+                <h3>Светло-серый</h3>
+                <p>#EEEEEA</p>
+                <p>Подложка для иллюстраций и примеров на светлом фоне</p>
+              </article>
+              <article class="swatch gradient">
+                <h3>Градиент</h3>
+                <p>#BCFA38 → #72C624</p>
+                <p>
+                  Крупные фигуры на обложках. Для кнопок используем ровный цвет
+                </p>
+              </article>
+            </div>
+            <h3>Основное действие</h3>
+            <p>
+              При наведении и нажатии лайм темнеет. Подпись остаётся графитовой
+              во всех трёх состояниях
+            </p>
+            <div class="states">
+              <div>
+                <i style="background: #befa36"></i>Обычное<small>#BEFA36</small>
+              </div>
+              <div>
+                <i style="background: #b0e932"></i>Наведение<small
+                  >#B0E932</small
+                >
+              </div>
+              <div>
+                <i style="background: #9dd027"></i>Нажатие<small>#9DD027</small>
+              </div>
+            </div>
+            <div class="dark">
+              <h3>Стажёр — продуктовый дизайнер</h3>
+              <p class="muted">Москва • Гибрид</p>
+            </div>
+            <p>
+              Для вторичных подписей на тёмном фоне используем белый с
+              прозрачностью 50%. Названия и важные условия оставляем белыми
+            </p>
+          </section>
+          <section class="panel" id="type" aria-labelledby="type-title">
+            <h2 id="type-title">Типографика</h2>
+            <dl class="types">
+              <div>
+                <dt>
+                  H1 · Акцентный заголовок<span
+                    >Druk Wide Cyr Bold · 37 px</span
+                  >
+                </dt>
+                <dd>Главный акцентный заголовок</dd>
+              </div>
+              <div>
+                <dt>
+                  H2 · Заголовок раздела<span>Inter SemiBold · 28 px</span>
+                </dt>
+                <dd>Заголовки разделов и промоблоков</dd>
+              </div>
+              <div>
+                <dt>
+                  H3 · Заголовок карточки<span>Inter SemiBold · 21 px</span>
+                </dt>
+                <dd>Заголовки карточек и подразделов</dd>
+              </div>
+              <div>
+                <dt>Основной текст<span>Inter SemiBold · 16 px</span></dt>
+                <dd>Основной текст, кнопки и фильтры</dd>
+              </div>
+              <div>
+                <dt>Подпись<span>Inter SemiBold · 12 px</span></dt>
+                <dd>Подписи и дополнительная информация</dd>
+              </div>
+            </dl>
+          </section>
+          <section
+            class="panel"
+            id="components"
+            aria-labelledby="components-title"
+          >
+            <h2 id="components-title">Сетка и отступы</h2>
+            <h3>Десктоп 1280 px</h3>
+            <p>
+              Шапка и обложка занимают 1136 px. Основной контент профиля и
+              каталога уже: 880 px. Оба контейнера выровнены по центру
+            </p>
+            <figure class="dark scheme">
+              <figcaption>Шапка · 72 + 1136 + 72 px</figcaption>
+              <div
+                aria-hidden="true"
+                style="grid-template-columns: 72fr 1136fr 72fr"
+              >
+                <span class="neutral">72</span><span class="lime">1136</span
+                ><span class="neutral">72</span>
+              </div>
+            </figure>
+            <figure class="dark scheme">
+              <figcaption>Контент · 200 + 880 + 200 px</figcaption>
+              <div
+                aria-hidden="true"
+                style="grid-template-columns: 200fr 880fr 200fr"
+              >
+                <span class="neutral">200</span><span class="lime">880</span
+                ><span class="neutral">200</span>
+              </div>
+            </figure>
+            <figure class="dark scheme">
+              <figcaption>
+                Каталог · фильтры 277, интервал 24, выдача 579 px
+              </figcaption>
+              <div
+                aria-hidden="true"
+                style="grid-template-columns: 277fr 24fr 579fr"
+              >
+                <span class="neutral">277</span><span class="neutral"></span
+                ><span class="lime">579</span>
+              </div>
+            </figure>
+            <div class="pairs">
+              <div class="dark">
+                <h3>По вертикали</h3>
+                <p>
+                  56 px до шапки высотой 75 px. Через 52 px начинается контент
+                  профиля.
+                </p>
+              </div>
+              <div class="dark">
+                <h3>Внутри профиля</h3>
+                <p>
+                  48 px между разделами, 16 px от заголовка до контента, 8 px до
+                  пояснения
+                </p>
+              </div>
+            </div>
+          </section>
+          <section class="panel" id="visual" aria-labelledby="visual-title">
+            <h2 id="visual-title">Визуальный язык</h2>
+            <h3>Выделение</h3>
+            <p>
+              Как в графическом редакторе, выделение показывает, с чем сейчас
+              работают. На сайте мы акцентируем одну часть заголовка сплошной
+              лаймовой подложкой
+            </p>
+            <div class="pattern">
+              <picture class=""
+                ><source
+                  media="(max-width: 700px)"
+                  srcset="assets/pattern-mobile.webp?v=3" />
+                <img src="assets/pattern.webp" alt="" loading="lazy" /></picture
+              ><strong>дизайн-стажировки</strong>
+            </div>
+            <p>
+              Оставляем вокруг текста свободное место. Фоновые квадраты
+              приглушаем к центру, чтобы они не мешали чтению. На странице 404
+              из самих ячеек складывается номер ошибки
+            </p>
+            <h3>3D-иллюстрации</h3>
+            <p>
+              Один предмет обозначает одно действие. Показываем фактуру бумаги,
+              металла и пластика. Лайм оставляем для детали, которая объясняет
+              действие
+            </p>
+            <div class="objects">
+              <figure>
+                <img src="assets/offer.webp" alt="" loading="lazy" />
+                <figcaption>Оффер</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/reply.webp" alt="" loading="lazy" />
+                <figcaption>Ответ</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/settings.webp" alt="" loading="lazy" />
+                <figcaption>Настройки</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="panel" id="voice" aria-labelledby="voice-title">
+            <h2 id="voice-title">Tone of Voice</h2>
+            <p>
+              Говорим на «ты», как коллега, который уже прошёл отбор. Предлагаем
+              конкретный следующий шаг и не обещаем, что кандидата возьмут
+            </p>
+            <article class="dark">
+              <h3>Поиск без результатов</h3>
+              <div class="pairs voice">
+                <div>
+                  <h4>Не так</h4>
+                  <p>По вашему запросу ничего не найдено</p>
+                </div>
+                <div>
+                  <h4>Так</h4>
+                  <p>
+                    С такими фильтрами стажировок нет. Убери город или выбери
+                    удалёнку
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="dark">
+              <h3>Дедлайн</h3>
+              <div class="pairs voice">
+                <div>
+                  <h4>Не так</h4>
+                  <p>Скорее! Не упусти стажировку мечты!</p>
+                </div>
+                <div>
+                  <h4>Так</h4>
+                  <p>
+                    Заявки принимают до 18 мая. Перед отправкой проверь ссылку
+                    на портфолио
+                  </p>
+                </div>
+              </div>
+            </article>
+            <article class="dark">
+              <h3>Первый кейс</h3>
+              <div class="pairs voice">
+                <div>
+                  <h4>Не так</h4>
+                  <p>Без коммерческого опыта будет сложно</p>
+                </div>
+                <div>
+                  <h4>Так</h4>
+                  <p>
+                    Начни с учебного проекта. Сравни два варианта и объясни свой
+                    выбор
+                  </p>
+                </div>
+              </div>
+            </article>
+          </section>
+          <section class="panel" id="media" aria-labelledby="media-title">
+            <h2 id="media-title">Носители</h2>
+            <div class="gallery">
+              <picture class=""
+                ><source
+                  media="(max-width: 700px)"
+                  srcset="assets/badges-mobile.webp" />
+                <img
+                  src="assets/badges.webp"
+                  alt="Бейджи YOU AT с лаймовыми лентами"
+                  loading="lazy"
+              /></picture>
+              <picture class=""
+                ><source
+                  media="(max-width: 700px)"
+                  srcset="assets/stickers-mobile.webp" />
+                <img
+                  src="assets/stickers.webp"
+                  alt="Фирменные наклейки YOU AT на ноутбуке"
+                  loading="lazy"
+              /></picture>
+              <picture class=""
+                ><source
+                  media="(max-width: 700px)"
+                  srcset="assets/worksheets-mobile.webp" />
+                <img
+                  src="assets/worksheets.webp"
+                  alt="Лист для заметок после собеседования"
+                  loading="lazy"
+              /></picture>
+            </div>
+          </section>
+        </main>
+      </div>
+      <footer>
+        <img src="assets/mark.svg" alt="YOU AT" />
+        <div>
+          <p>
+            Если есть вопросы, идеи или вы хотите принять участие в раннем
+            доступе — напишите нам
+            <a href="mailto:YOUAT@mail.ru">YOUAT@mail.ru</a>
+          </p>
+          <p>© 2026 YOU AT</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
