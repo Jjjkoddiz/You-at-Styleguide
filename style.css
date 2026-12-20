@@ -623,13 +623,8 @@ footer a {
   .scheme span {
     font-size: 10px;
   }
-  .pattern,
-  .gallery picture {
+  .pattern {
     aspect-ratio: 4/5;
-  }
-  .gallery img {
-    height: 100%;
-    object-fit: cover;
   }
   .objects {
     grid-template-columns: 1fr;
